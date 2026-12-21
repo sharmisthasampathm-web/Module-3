@@ -16,7 +16,25 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
+def remove_nth_character(text, n):
+    result = ""
 
+    for i in range(len(text)):
+        if i != n:
+            result += text[i]
+
+    return result
+
+
+text = input("Enter a string: ")
+n = int(input("Enter the index to remove (starting at 0): "))
+
+if 0 <= n < len(text):
+    print("Result:", remove_nth_character(text, n))
+else:
+    print("Index is out of range.")
 ## Output
+<img width="496" height="102" alt="image" src="https://github.com/user-attachments/assets/3df9de5b-9624-4a00-81aa-a78418a07049" />
 
 ## Result
+Hence from the above program we can understand that the string can be accepted or removed at a specified index.
