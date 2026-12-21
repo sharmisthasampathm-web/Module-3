@@ -15,6 +15,18 @@ To write a Python program that filters out and returns all elements from a list 
 
 ## 🧾 Program
 Add code here
+import re
+
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+filtered = []
+
+for word in items:
+    if re.search(r'e', word) is None:
+        filtered.append(word)
+
+print(filtered)
 ## Output
+<img width="162" height="50" alt="image" src="https://github.com/user-attachments/assets/15cecd00-bf29-451e-bbb1-967e811b3da3" />
 
 ## Result
+Hence above program we can understand that filters out and returns all elements from a list.
